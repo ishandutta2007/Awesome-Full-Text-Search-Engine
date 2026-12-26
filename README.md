@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Search](https://mongodb.com)**  
-
-  Fully managed Apache Lucene-powered full-text and hybrid vector search engine embedded directly inside MongoDB Atlas with automatic index sync, fuzzy matching, facets, and autocomplete.
-
-
-
-- **[Algolia](https://algolia.com)**  
-
-  Ultra-fast hosted NeuralSearch API uniting typo-tolerant keyword matching, semantic vector retrieval, AI re-ranking, and dynamic merchandising for e-commerce and SaaS apps.
-
-
-
-- **[Elastic Cloud (Elasticsearch & Elastic Enterprise Search)](https://elastic.co)**  
-
-  Cloud-hosted distributed search and analytics engine combining BM25 lexical scoring, ELSER sparse vectors, dense k-NN search, and real-time log/document indexing.
-
-
-
-- **[Typesense Cloud](https://typesense.org)**  
-
-  Managed cloud hosting for the open-source C++ Typesense search engine offering globally distributed Search Delivery Networks (SDNs), sub-50ms typo tolerance, and built-in vector embeddings.
-
-
-
-- **[Meilisearch Cloud](https://meilisearch.com)**  
-
-  Fully managed cloud service for the open-source Rust Meilisearch engine featuring instant search-as-you-type, hybrid semantic search, multi-tenant API keys, and zero-ops scaling.
-
-
-
-- **[Vespa Cloud](https://vespa.ai)**  
-
-  Managed big-data serving engine running hybrid lexical BM25, multi-vector ColBERT/dense retrieval, and machine-learned tensor ranking models across billions of documents.
-
-
-
-- **[Amazon OpenSearch Service](https://amazon.com)**  
-
-  Fully managed AWS deployment of open-source OpenSearch supporting serverless collections, neural hybrid search pipelines, ultra-warm S3 tiers, and fine-grained security.
-
-
-
-- **[Swiftype (Elastic Site Search)](https://swiftype.com)**  
-
-  Hosted site and app search platform featuring automated web crawlers, customizable relevance weighting, synonym management, and real-time search analytics.
-
-
-
-- **[Coveo](https://coveo.com)**  
-
-  Enterprise AI relevance and federated search platform delivering personalized, permission-trimmed search and generative answering across commerce, service, and workplace repositories.
-
-
-
-- **[Lucidworks](https://lucidworks.com)**  
-
-  Enterprise search and AI discovery platform built on Apache Solr offering hybrid semantic-lexical search, signal-based behavioral ranking, and large-scale catalog merchandising.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon OpenSearch Service](https://amazon.com)** | Fully managed AWS deployment of open-source OpenSearch supporting serverless collections, neural hybrid search pipelines, ultra-warm S3 tiers, and fine-grained security. | ~$0.036/hr (~$26/mo) for `t3.small.search` | 12-month AWS Free Tier: 750 hrs/mo of `t2.small.search` or `t3.small.search` + 10 GB/mo EBS storage | ~$100B+ AWS annual revenue (Amazon) |
+| **[MongoDB Atlas Search](https://mongodb.com)** | Fully managed Apache Lucene-powered full-text and hybrid vector search engine embedded directly inside MongoDB Atlas with automatic index sync, fuzzy matching, facets, and autocomplete. | $0.011/hr (~$8/mo) Flex tier; $0.08/hr (~$58/mo) dedicated M10 | Free forever (M0): 512 MB storage, shared vCPU/RAM (~100 ops/sec), max 500 connections | ~$2.5B–$2.9B annual revenue (~$22B–$23B market cap) |
+| **[Elastic Cloud (Elasticsearch & Elastic Enterprise Search)](https://elastic.co)** | Cloud-hosted distributed search and analytics engine combining BM25 lexical scoring, ELSER sparse vectors, dense k-NN search, and real-time log/document indexing. | $99/mo (Standard hosted base configuration) | 14-day free trial across Search, Observability, and Security | ~$1.87B annual revenue (~$9.5B market cap) |
+| **[Swiftype (Elastic Site Search)](https://swiftype.com)** | Hosted site and app search platform featuring automated web crawlers, customizable relevance weighting, synonym management, and real-time search analytics. | $79/mo (Standard Site Search tier) | 14-day free trial (no credit card required) | ~$1.87B annual revenue (~$9.5B market cap, Elastic N.V.) |
+| **[Algolia](https://algolia.com)** | Ultra-fast hosted NeuralSearch API uniting typo-tolerant keyword matching, semantic vector retrieval, AI re-ranking, and dynamic merchandising for e-commerce and SaaS apps. | $0.50 per 1K extra searches & $0.40 per 1K extra records (Grow) | Free forever (Build): 10,000 search requests/mo, 50,000 records, 1 GB index, 5,000 recommendations/mo | ~$1.1B valuation (Series C) |
+| **[Coveo](https://coveo.com)** | Enterprise AI relevance and federated search platform delivering personalized, permission-trimmed search and generative answering across commerce, service, and workplace repositories. | ~$600/mo base package (~$990/mo for Salesforce Pro+) | 14- to 30-day free trial / sandbox environment | ~$148M–$158M annual revenue (~$270M–$300M+ EV) |
+| **[Lucidworks](https://lucidworks.com)** | Enterprise search and AI discovery platform built on Apache Solr offering hybrid semantic-lexical search, signal-based behavioral ranking, and large-scale catalog merchandising. | ~$28,000/yr minimum enterprise contract (custom quote) | Sales-led custom PoC / demo only (no self-serve free trial) | ~$45M–$75M est. revenue (~$270M–$370M Series F valuation) |
+| **[Vespa Cloud](https://vespa.ai)** | Managed big-data serving engine running hybrid lexical BM25, multi-vector ColBERT/dense retrieval, and machine-learned tensor ranking models across billions of documents. | Resource-based hourly billing (vCPU, RAM, disk, GPU) | $300 in free trial credits (no credit card required; auto-pauses when exhausted) | ~$6M–$11M est. ARR (~$124M Series A valuation) |
+| **[Meilisearch Cloud](https://meilisearch.com)** | Fully managed cloud service for the open-source Rust Meilisearch engine featuring instant search-as-you-type, hybrid semantic search, multi-tenant API keys, and zero-ops scaling. | ~$15–$20/mo (Cloud XS instance) | 14-day free trial (no credit card required) | ~$1M–$10M est. revenue (~$60M Series A valuation) |
+| **[Typesense Cloud](https://typesense.org)** | Managed cloud hosting for the open-source C++ Typesense search engine offering globally distributed Search Delivery Networks (SDNs), sub-50ms typo tolerance, and built-in vector embeddings. | ~$16–$22/mo (~$0.02–$0.03/hr for 0.5 GB RAM / Burst vCPU) | One-time free tier: 720 cluster-hours + 10 GB outbound bandwidth | Venture-backed startup (seed/venture-funded; private) |
 
 
 
