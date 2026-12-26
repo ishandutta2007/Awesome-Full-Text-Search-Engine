@@ -142,13 +142,17 @@ Contributions are welcome! 🎉 Open a PR to add or update entries. Keep descrip
 
 ## ⭐ Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Full-Text-Search-Engine&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Full-Text-Search-Engine&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Full-Text-Search-Engine&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Full-Text-Search-Engine&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/sgg?repos=ishandutta2007/Awesome-Full-Text-Search-Engine&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Full-Text-Search-Engine&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring this repository! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
